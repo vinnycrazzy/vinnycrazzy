@@ -1,18 +1,61 @@
-### Olá, bem-vindo ao meu Github!
+<div align="center">
 
-## Tecnologias em Utilização 
-<div style="display: inline_block; text-align: center;"><br>
- <img align="center" alt="Ruby" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-plain.svg">
- <img align="center" alt="Ruby on Rails" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/rails/rails-plain.svg">
- <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
- <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
- <img align="center" alt="Javascript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
- <img align="center" alt="NodeJS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
- <img align="center" alt="Docker" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
+# Olá, eu sou o Vinícius 👋
+
+### Desenvolvimento web · Interfaces · Aplicações full stack
+
+Svelte & SvelteKit · React & Next.js · Supabase · Ruby on Rails
+
+<a href="mailto:vinnycrazzy@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Entre em contato por email"></a>
+<a href="https://instagram.com/vinnyvieira42"><img src="https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram de Vinícius"></a>
+<a href="https://github.com/vinnycrazzy?tab=repositories"><img src="https://img.shields.io/badge/Projetos-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Explore meus repositórios"></a>
+
 </div>
 
-## Redes Sociais
-<div> 
- <a href="https://instagram.com/vinnyvieira42" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- <a href = "mailto:vinnycrazzy@gmail.com"><img src="https://img.shields.io/badge/-mail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+---
+
+## Minha stack
+
+### Interfaces & frameworks
+
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+![SvelteKit](https://img.shields.io/badge/SvelteKit-18181B?style=for-the-badge&logo=svelte&logoColor=FF3E00)
+![React](https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
+
+### Backend & dados
+
+![Supabase](https://img.shields.io/badge/Supabase-18181B?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
+![Node.js](https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white)
+
+### Linguagens & ferramentas
+
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+</div>
+
+## Atividades
+
+<details>
+<summary>🔥 Minha sequência de contribuições</summary>
+
+<br>
+
+[![Total de contribuições, sequência atual e maior sequência](https://streak-stats.demolab.com/?user=vinnycrazzy&theme=github-dark-blue&hide_border=true)](https://github.com/vinnycrazzy)
+
+</details>
+
+---
+
+<div align="center">
+
+**Vamos trocar uma ideia?**
+
+[Me envie um email](mailto:vinnycrazzy@gmail.com) · [Me encontre no Instagram](https://instagram.com/vinnyvieira42)
+
 </div>
