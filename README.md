@@ -6,6 +6,7 @@
 
 Svelte & SvelteKit · React & Next.js · Supabase · Ruby on Rails
 
+<a href="https://rebweb.com.br"><img src="https://img.shields.io/badge/Website-18181B?style=for-the-badge" alt="Meu Site"></a>
 <a href="mailto:vinnycrazzy@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Entre em contato por email"></a>
 <a href="https://instagram.com/vinnyvieira42"><img src="https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram de Vinícius"></a>
 <a href="https://github.com/vinnycrazzy?tab=repositories"><img src="https://img.shields.io/badge/Projetos-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Explore meus repositórios"></a>
@@ -15,6 +16,12 @@ Svelte & SvelteKit · React & Next.js · Supabase · Ruby on Rails
 ---
 
 ## Minha stack
+
+### Arquiteturas
+
+![Cloudflare](https://img.shields.io/badge/Cloudflare-FF3E00?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Akamai](https://img.shields.io/badge/Akamai-3071dc?style=for-the-badge&logo=akamai&logoColor=white)
+![Hetzner](https://img.shields.io/badge/Hetzner-d40c2e?style=for-the-badge&logo=hetzner&logoColor=white)
 
 ### Interfaces & frameworks
 
